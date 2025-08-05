@@ -9,6 +9,8 @@ import com.facebook.react.ReactNativeHost
 import com.facebook.react.ReactPackage
 import com.facebook.react.defaults.DefaultReactHost.getDefaultReactHost
 import com.facebook.react.defaults.DefaultReactNativeHost
+//import com.mrousavy.camera.CameraPackage; // Make sure this is imported
+
 
 class MainApplication : Application(), ReactApplication {
 
